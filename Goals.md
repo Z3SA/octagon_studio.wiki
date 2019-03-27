@@ -4,7 +4,7 @@
 
 - [x] Moved from two-package.json structure to one-package.json
 - [x] Removed all excess code
-- [ ] Integrated TypeScript
+- [x] Integrated TypeScript
 - [x] Removed Flow
 - [ ] Updated ES of Babel and ESLint to ECMAScript 9
 - [ ] Updated React to 16.8
