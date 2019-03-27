@@ -35,13 +35,13 @@ Releases will have 8 major versions like Mk 0, Mk 1 etc. Minor versions will be 
 - Anomalies Editor
 - Locations Manager
 
-# Mk 6
+## Mk 6
 - Quest Editor
 
-# Mk 7
+## Mk 7
 - HUD Editor
 
-# Mk 8
+## Mk 8
 - Mass refactoring
 
 ## End of development
