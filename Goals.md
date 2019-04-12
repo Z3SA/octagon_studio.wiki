@@ -7,13 +7,13 @@
 - [x] Integrated TypeScript
 - [x] Removed Flow
 - [ ] Updated ES of Babel and ESLint to ECMAScript 9
-- [ ] Updated React to 16.8
+- [x] Updated React to 16.8
 
 ---
 
 ## Mk 0
 
-- [ ] i18n support
+- [x] i18n support
 - [ ] Theme support (with CSS vars)
 - [ ] Module support
 - [ ] Text editor with Monaco Editor
