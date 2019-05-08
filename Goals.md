@@ -16,7 +16,7 @@
 - [x] i18n support
 - [x] Theme support
 - [x] Module support
-- [ ] Text editor with Monaco Editor
+- [ ] Settings window
 - [ ] Platform Manager
   - [ ] Platform creating
   - [ ] Platform export
@@ -28,6 +28,6 @@
   - [ ] Project opening
   - [ ] Project closing
   - [ ] Project auto-opening after launch of editor
-- [ ] Settings window
+- [ ] Text editor with Monaco Editor
 - [ ] File Explorer
 - [ ] Git Syncer
