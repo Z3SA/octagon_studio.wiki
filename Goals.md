@@ -16,7 +16,7 @@
 - [x] i18n support
 - [x] Theme support
 - [x] Module support
-- [ ] Settings window
+- [x] Settings window
 - [ ] Platform Manager
   - [ ] Platform creating
   - [ ] Platform export
